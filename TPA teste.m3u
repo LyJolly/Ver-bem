@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:1 tvg-name="TPA 1" tvg-logo="hhh" group-title="ANGOLA",TPA 1
+http://vamosnessa.lyjolly1994.workers.dev/live/PaiBom/Senha/1.ts
+#EXTINF:1 tvg-name="TPA 2" tvg-logo="iii" group-title="ANGOLA",TPA 2
+http://vamosnessa.lyjolly1994.workers.dev/live/PaiBom/Senha/2.ts
